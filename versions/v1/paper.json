@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 66265,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "36592154bcef664b458d61f65f63eae6f0dc3a1230677b60f08f8068e7256b50",
+      "sha256": "36592154bcef664b458d61f65f63eae6f0dc3a1230677b60f08f8068e7256b50"
+    },
+    "source": {
+      "bytes": 10730,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "4ea21ea025091f37fcd4f20d19939e729fabbe5cc4c1bfffb9ffd4b02f466a81",
+      "sha256": "4ea21ea025091f37fcd4f20d19939e729fabbe5cc4c1bfffb9ffd4b02f466a81"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We prove Kimberling's conjecture that all coefficients in the left limit at 19/21 are nonnegative (OEIS A289923, COMMENTS, revision 2, 18 July 2017) by extending Barker's rational formula (20 July 2017) and the positivity argument of Genbox (28 November 2026, A289923, a_nonneg). A family of such limits increases coefficientwise to an exact reciprocal series. For step ten it connects the conjecture to the companion at 9/10. For each even step all members have the same positive indices, with last zero at 69 for step ten.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 1,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "79dfe4f731baccd42dd3c56cf6331a0ddd3cafdb",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/79dfe4f731baccd42dd3c56cf6331a0ddd3cafdb/D5/S1/Recurrence/Invariants/A289923LeftLimitNonnegative.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 66265,
+      "sha256": "36592154bcef664b458d61f65f63eae6f0dc3a1230677b60f08f8068e7256b50",
+      "url": "/api/v1/collected-papers/oeis-a289923-left-limit-nonnegativity/files/pdf?version=1"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-21T01:41:48.210607611Z",
+    "record": "oeis-a289923-left-limit-nonnegativity",
+    "repository_name": "10.5281-zenodo.25468191-nonnegativity-in-kimberling-s-reciprocal-series-via-extensions-of-barker-s",
+    "source": {
+      "bytes": 10730,
+      "sha256": "4ea21ea025091f37fcd4f20d19939e729fabbe5cc4c1bfffb9ffd4b02f466a81",
+      "url": "/api/v1/collected-papers/oeis-a289923-left-limit-nonnegativity/files/source?version=1"
+    },
+    "title": "Nonnegativity in Kimberling's reciprocal series via extensions of Barker's formulas and Genbox's proofs",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-21T01:41:48.210607611Z",
+        "revision": "1",
+        "version": 1,
+        "version_label": null
+      }
+    ],
+    "work": "oeis-a289923-left-limit-nonnegativity"
+  }
+}

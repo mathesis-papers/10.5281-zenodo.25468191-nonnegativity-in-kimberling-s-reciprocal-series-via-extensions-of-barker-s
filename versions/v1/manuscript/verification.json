@@ -1,0 +1,111 @@
+{
+  "arithmetic": "exact integers and fractions; no rounding",
+  "barker_generating_functions": {
+    "entries": [
+      "A289923",
+      "A289922"
+    ],
+    "indices": [
+      0,
+      400
+    ],
+    "polynomial_identity": "numerator and denominator each multiplied by 1+x"
+  },
+  "barker_tenths_identity": true,
+  "coefficientwise_stabilization": {
+    "indices": [
+      0,
+      400
+    ],
+    "offset": "1/(2*q*(N+1))"
+  },
+  "comparison_and_support": {
+    "d": [
+      2,
+      10
+    ],
+    "even_m": [
+      2,
+      20
+    ],
+    "indices": [
+      0,
+      400
+    ]
+  },
+  "exact_endpoint_first_negative": {
+    "index": 32,
+    "value": -1
+  },
+  "exact_parameter_family": {
+    "even_v": [
+      2,
+      20
+    ],
+    "indices": [
+      0,
+      400
+    ]
+  },
+  "first_perturbation_difference": {
+    "index": 47619063,
+    "residues": 21,
+    "value": -1
+  },
+  "fixed_perturbation": {
+    "epsilon": "1/1000000000",
+    "indices": [
+      0,
+      2000
+    ]
+  },
+  "left_limit_family": {
+    "even_m": [
+      2,
+      20
+    ],
+    "indices": [
+      0,
+      400
+    ]
+  },
+  "oeis_tables": {
+    "A289921": {
+      "indices": [
+        0,
+        10000
+      ],
+      "source_sha256": "0e48880352dd40003302ab6f4e1f084bed21e414f085dcf4c41a0b86f03c138d",
+      "source_url": "https://oeis.org/A289921/b289921.txt",
+      "terms": 10001
+    },
+    "A289922": {
+      "indices": [
+        0,
+        10000
+      ],
+      "source_sha256": "5b351307b850d6064149490c50c6eacc5b6c738f0ff26f98748bb4355eef80a9",
+      "source_url": "https://oeis.org/A289922/b289922.txt",
+      "terms": 10001
+    },
+    "A289923": {
+      "indices": [
+        0,
+        10000
+      ],
+      "source_sha256": "1ef862d48680526bc3ab92a54f011610577c82282ab1c8d5cc0c0cb371e36e98",
+      "source_url": "https://oeis.org/A289923/b289923.txt",
+      "terms": 10001
+    }
+  },
+  "positive_support": {
+    "indices": [
+      0,
+      400
+    ],
+    "intervals": "[10*k,11*k+2] for integer k>=0",
+    "last_zero": 69,
+    "positive_from": 70
+  },
+  "status": "all exact checks passed"
+}

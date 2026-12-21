@@ -1,0 +1,23 @@
+{
+  "id": "oeis-a289923-left-limit-nonnegativity",
+  "revision": 1,
+  "problem_ids": [
+    "oeis-a289923-left-limit-nonnegativity"
+  ],
+  "topic": "Kimberling's conjecture that all coefficients of the reciprocal floor-series left limit at 19/21 are nonnegative",
+  "title": "Nonnegativity in Kimberling's reciprocal series via extensions of Barker's formulas and Genbox's proofs",
+  "creators": [
+    {
+      "name": "Ma, Haobo",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Zhang, Wenlin",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "We prove Kimberling's conjecture that all coefficients in the left limit at 19/21 are nonnegative (OEIS A289923, COMMENTS, revision 2, 18 July 2017) by extending Barker's rational formula (20 July 2017) and the positivity argument of Genbox (28 November 2026, A289923, a_nonneg). A family of such limits increases coefficientwise to an exact reciprocal series. For step ten it connects the conjecture to the companion at 9/10. For each even step all members have the same positive indices, with last zero at 69 for step ten.",
+  "summary": "A two-parameter family of reciprocal floor series increases coefficientwise to the exact companion series. The note determines their common support and the first discrepancy caused by a fixed perturbation.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/79dfe4f731baccd42dd3c56cf6331a0ddd3cafdb/D5/S1/Recurrence/Invariants/A289923LeftLimitNonnegative.lean"
+}

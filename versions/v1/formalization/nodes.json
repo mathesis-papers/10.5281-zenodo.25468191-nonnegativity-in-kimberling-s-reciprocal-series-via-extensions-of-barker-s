@@ -1,0 +1,189 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:oeis-a289923-left-limit-nonnegativity:1:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "79dfe4f731baccd42dd3c56cf6331a0ddd3cafdb",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/79dfe4f731baccd42dd3c56cf6331a0ddd3cafdb/D5/S1/Recurrence/Invariants/A289923LeftLimitNonnegative.lean"
+      },
+      "lineage": "collected:oeis-a289923-left-limit-nonnegativity:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "oeis-a289923-left-limit-nonnegativity",
+      "scope": "in_scope",
+      "statement": "The limits $A_d$ exist uniquely. We have\n\\begin{equation}\n A_d=\\frac{(1+x)^2(1+xy^d)}{Q_d},\\qquad\n B=\\frac{(1+x)^2(1-y)}{Q_\\infty}.\n\\end{equation}\nAll coefficients are nonnegative. More precisely,\n\\begin{equation}\n A_{d+1}-A_d=\\frac{(1+x)^4y^{d+1}}{Q_d Q_{d+1}},\n \\qquad B-A_d=\\frac{(1+x)^4y^{d+1}}{Q_d Q_\\infty}.\n\\end{equation}\nThus $A_d$ increases coefficientwise to $B$. Both differences first have\na nonzero coefficient at degree $(d+1)m$, where it equals one.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Nonnegativity in Kimberling's reciprocal series via extensions of Barker's formulas and Genbox's proofs",
+      "toolchain": null,
+      "version": 1,
+      "work": "oeis-a289923-left-limit-nonnegativity"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:oeis-a289923-left-limit-nonnegativity:1:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "79dfe4f731baccd42dd3c56cf6331a0ddd3cafdb",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/79dfe4f731baccd42dd3c56cf6331a0ddd3cafdb/D5/S1/Recurrence/Invariants/A289923LeftLimitNonnegative.lean"
+      },
+      "lineage": "collected:oeis-a289923-left-limit-nonnegativity:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "oeis-a289923-left-limit-nonnegativity",
+      "scope": "in_scope",
+      "statement": "For both $A_d$ and $B$ the indices of strictly positive coefficients are\n\\[\n \\bigcup_{k\\ge0}\\bigl([km,(m+1)k+2]\\cap\\mathbb Z\\bigr).\n\\]\nFor $m=2$ every coefficient is positive. For $m\\ge4$ the last zero\nis at $m(m-3)-1$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Nonnegativity in Kimberling's reciprocal series via extensions of Barker's formulas and Genbox's proofs",
+      "toolchain": null,
+      "version": 1,
+      "work": "oeis-a289923-left-limit-nonnegativity"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:oeis-a289923-left-limit-nonnegativity:1:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "79dfe4f731baccd42dd3c56cf6331a0ddd3cafdb",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/79dfe4f731baccd42dd3c56cf6331a0ddd3cafdb/D5/S1/Recurrence/Invariants/A289923LeftLimitNonnegative.lean"
+      },
+      "lineage": "collected:oeis-a289923-left-limit-nonnegativity:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "oeis-a289923-left-limit-nonnegativity",
+      "scope": "in_scope",
+      "statement": "The coefficients of A289923 and A289921 are nonnegative. Both have last\nzero at $69$. They agree through degree $29$, and at degree $30$ the\ncoefficient of A289921 exceeds that of A289923 by one.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Nonnegativity in Kimberling's reciprocal series via extensions of Barker's formulas and Genbox's proofs",
+      "toolchain": null,
+      "version": 1,
+      "work": "oeis-a289923-left-limit-nonnegativity"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:oeis-a289923-left-limit-nonnegativity:1:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "79dfe4f731baccd42dd3c56cf6331a0ddd3cafdb",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/79dfe4f731baccd42dd3c56cf6331a0ddd3cafdb/D5/S1/Recurrence/Invariants/A289923LeftLimitNonnegative.lean"
+      },
+      "lineage": "collected:oeis-a289923-left-limit-nonnegativity:s4",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "oeis-a289923-left-limit-nonnegativity",
+      "scope": "in_scope",
+      "statement": "Exact substitution at $19/21$ gives A289922 with $[x^{32}]F_{19/21}=-1$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Nonnegativity in Kimberling's reciprocal series via extensions of Barker's formulas and Genbox's proofs",
+      "toolchain": null,
+      "version": 1,
+      "work": "oeis-a289923-left-limit-nonnegativity"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s5",
+      "contributor": null,
+      "identity": "collected:oeis-a289923-left-limit-nonnegativity:1:s5",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "79dfe4f731baccd42dd3c56cf6331a0ddd3cafdb",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/79dfe4f731baccd42dd3c56cf6331a0ddd3cafdb/D5/S1/Recurrence/Invariants/A289923LeftLimitNonnegative.lean"
+      },
+      "lineage": "collected:oeis-a289923-left-limit-nonnegativity:s5",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "oeis-a289923-left-limit-nonnegativity",
+      "scope": "in_scope",
+      "statement": "For $r=19/21-10^{-9}$ the first difference $[x^n](F_r-A_2)$ occurs at\n$n=47\\,619\\,063$ and equals $-1$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Nonnegativity in Kimberling's reciprocal series via extensions of Barker's formulas and Genbox's proofs",
+      "toolchain": null,
+      "version": 1,
+      "work": "oeis-a289923-left-limit-nonnegativity"
+    }
+  ]
+}

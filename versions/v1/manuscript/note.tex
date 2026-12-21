@@ -1,0 +1,251 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Nonnegativity in Kimberling's reciprocal series via extensions of Barker's formulas and Genbox's proofs},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Reciprocal floor series; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Nonnegativity in Kimberling's reciprocal series\\
+\large via extensions of Barker's formulas and Genbox's proofs}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{19 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We prove Kimberling's conjecture that all coefficients in the left limit at
+$19/21$ are nonnegative (OEIS A289923, COMMENTS, revision 2, 18 July 2017)
+by extending Barker's rational formula (20 July 2017) and the positivity
+argument of Genbox (28 November 2026, A289923, \texttt{a\_nonneg}).
+A family of such limits increases coefficientwise to an exact reciprocal series.
+For step ten it connects the conjecture to the companion at $9/10$.
+For each even step all members have the same positive indices, with last zero at $69$ for step ten.
+\end{abstract}
+
+\section{Two conjectures}
+For $0<r<1$ put
+\[
+ D_r(x)=\sum_{k\ge0}(-1)^k\lfloor 1+(k+1)r\rfloor x^k,\qquad
+ F_r(x)=D_r(x)^{-1}\in\mathbb Z[[x]].
+\]
+The constant term is one. We write $[x^n]$ for coefficient extraction.
+A left limit means eventual agreement at each fixed index as $r$ approaches
+the indicated value from below.
+
+Kimberling wrote \emph{Conjecture: all the terms are nonnegative} for both
+the left limit at $19/21$ and the value at $9/10$ \cite{left,tenth}.
+The distinction matters even for the sign. At $19/21$ itself the coefficient
+of $x^{32}$ is $-1$ \cite{exact}. Barker gave rational formulas for all three
+series. Genbox proved the two sign assertions for explicit integer weights
+\cite{gen}. We derive the weights from the floors and vary the spacing of
+their jumps to compare the two sequences at every index.
+
+\section{A family with common support}
+Take an even integer $m\ge2$ and an integer $d\ge2$. Set $q=dm+1$,
+$\rho_d=1-d/q$, $y=x^m$, and
+\[
+ S_j=y+\cdots+y^j\quad(j\ge1),\qquad Q_d=1-(1+x)S_d+xy^d,
+ \qquad Q_\infty=1-(2+x)y .
+\]
+Write $A_d$ for the left limit of $F_r$ at $\rho_d$ and
+$B=F_{1-1/m}$. We suppress $m$ in these symbols.
+
+\begin{theorem}
+The limits $A_d$ exist uniquely. We have
+\begin{equation}
+ A_d=\frac{(1+x)^2(1+xy^d)}{Q_d},\qquad
+ B=\frac{(1+x)^2(1-y)}{Q_\infty}.
+\end{equation}
+All coefficients are nonnegative. More precisely,
+\begin{equation}
+ A_{d+1}-A_d=\frac{(1+x)^4y^{d+1}}{Q_d Q_{d+1}},
+ \qquad B-A_d=\frac{(1+x)^4y^{d+1}}{Q_d Q_\infty}.
+\end{equation}
+Thus $A_d$ increases coefficientwise to $B$. Both differences first have
+a nonzero coefficient at degree $(d+1)m$, where it equals one.
+\end{theorem}
+
+\begin{proof}
+Suppose $0<\rho_d-r<1/(q(N+1))$ with $N\ge0$ and $0<r<1$.
+For $1\le j\le N+1$, we have
+\[
+ \lfloor1+jr\rfloor=\lceil j\rho_d\rceil=j-\lfloor jd/q\rfloor.
+\]
+Indeed the decrease $j(\rho_d-r)$ lies strictly between zero and $1/q$.
+It takes an integer just below itself and cannot cross an integer when
+$j\rho_d$ has nonzero fractional part. The inverse of $1+\sum_{i\ge1}u_ix^i$
+has $c_0=1$ and $c_n=-\sum_{i=1}^n u_i c_{n-i}$ for $n>0$.
+Thus the inverse stabilizes uniquely through degree $N$. Also, if two such
+denominators first differ at a positive index, their inverses first differ
+there by the opposite amount.
+
+For integers $h\ge0$ and $1\le i\le d$, the function
+$k\mapsto\lfloor(k+1)d/q\rfloor$ reaches level $hd+i$ at
+$k=hq+\lceil iq/d\rceil-1=hq+im$.
+Summing these unit jumps gives
+\[
+ \sum_{k\ge0}\lfloor(k+1)d/q\rfloor z^k
+ =\frac{\sum_{i=1}^d z^{im}}{(1-z)(1-z^q)}.
+\]
+Subtract this from $(1-z)^{-2}$ and put $z=-x$. Since $m$ is even
+and $q$ odd, the limiting denominator is
+$(1+x)^{-2}-S_d/((1+x)(1+xy^d))$. Inversion gives $A_d$.
+At $1-1/m$ the exact weight is
+$k+1-\lfloor k/m\rfloor$. The subtracted term now has jumps at
+$m,2m,\ldots$, so the denominator is
+$(1+x)^{-2}-y/((1+x)(1-y))$. This gives $B$.
+
+For the comparison, $S_{d+1}=S_d+y^{d+1}$ and
+$(1-y)S_d=y-y^{d+1}$ give
+\begin{align*}
+ (1+xy^{d+1})Q_d-(1+xy^d)Q_{d+1}
+ &=(1-y)Q_d-(1+xy^d)Q_\infty\\
+ &=(1+x)^2y^{d+1}.
+\end{align*}
+This proves (2). Both $1-Q_d=(1+x)S_{d-1}+y^d$ and
+$1-Q_\infty=(2+x)y$ have zero constant term and nonnegative coefficients.
+Hence $1/Q_d$ and $1/Q_\infty$ have nonnegative coefficients by geometric
+expansion. This proves nonnegativity for $A_d$ and both differences,
+hence for $B$ as well. The leading terms in (2) give the first changes
+and eventual equality to $B$ in each fixed degree.
+\end{proof}
+
+\begin{corollary}
+For both $A_d$ and $B$ the indices of strictly positive coefficients are
+\[
+ \bigcup_{k\ge0}\bigl([km,(m+1)k+2]\cap\mathbb Z\bigr).
+\]
+For $m=2$ every coefficient is positive. For $m\ge4$ the last zero
+is at $m(m-3)-1$.
+\end{corollary}
+\begin{proof}
+For $A_d$ the geometric expansion permits steps $m$ and $m+1$
+because $d\ge2$. Every other step is a sum of these, as is $dm+1$.
+The factor $(1+x)^2$ adds $0,1,2$. Exactly $k$ basic steps followed
+by this addition give the displayed interval. For $B$, write
+\[
+ B=(1+x)^2+\sum_{k\ge1} y^k(1+x)^3(2+x)^{k-1}.
+\]
+The polynomial multiplying $y^k$ has positive coefficients in every
+degree from zero to $k+2$. The gap after interval $k$ contains
+$\max(0,m-k-3)$ integers. For $m\ge4$ the last gap follows $k=m-4$
+and contains just one integer.
+\end{proof}
+
+\section{Step ten}
+\begin{corollary}
+The coefficients of A289923 and A289921 are nonnegative. Both have last
+zero at $69$. They agree through degree $29$, and at degree $30$ the
+coefficient of A289921 exceeds that of A289923 by one.
+\end{corollary}
+\begin{proof}
+At $m=10$, $d=2$, the two series are
+\[
+ A_2=\frac{(1+x)^2(1+x^{21})}{1-x^{10}-x^{11}-x^{20}},
+ \qquad B=\frac{(1+x)^2(1-x^{10})}{1-2x^{10}-x^{11}} .
+\]
+Apply (2) and Corollary 2. In particular, writing $a_n=[x^n]A_2$,
+$p_n=[x^n](1+x)^2(1+x^{21})$ and setting negative indices to zero gives
+$a_n=p_n+a_{n-10}+a_{n-11}+a_{n-20}$.
+\end{proof}
+
+\begin{corollary}
+Exact substitution at $19/21$ gives A289922 with $[x^{32}]F_{19/21}=-1$.
+\end{corollary}
+\begin{proof}
+The weight increases by one precisely at $21\mid k+1$. Hence
+\[
+ D_{19/21}=A_2^{-1}+\frac{x^{20}}{1+x^{21}},\qquad
+ F_{19/21}=\frac{(1+x)^2(1+x^{21})}{1-x^{10}-x^{11}+2x^{21}+x^{22}}.
+\]
+Putting $b_n=[x^n]F_{19/21}$ gives
+$b_n=p_n+b_{n-10}+b_{n-11}-2b_{n-21}-b_{n-22}$.
+Thus $(b_{10},b_{11},b_{21},b_{22})=(1,3,3,3)$ and
+$b_{32}=3+3-6-1=-1$.
+\end{proof}
+
+Multiplying the numerator and denominator of each of Barker's three
+formulas by $1+x$ gives the displayed fractions. The first formula
+in A289923 instead specifies a fixed perturbation. Its scope is exact
+for the following finite prefix.
+
+\begin{corollary}
+For $r=19/21-10^{-9}$ the first difference $[x^n](F_r-A_2)$ occurs at
+$n=47\,619\,063$ and equals $-1$.
+\end{corollary}
+\begin{proof}
+Put $j=n+1$ and let $s$ be the representative of $19j\bmod21$ in
+$\{1,\ldots,21\}$. The distance from $19j/21$ to the largest integer
+strictly below it is $s/21$. Thus the floor weight first drops when
+$21j>s\,10^9$, with equality still giving agreement.
+For $s=1$ we need $j\equiv10\bmod21$, so the first such $j$ above
+$10^9/21$ is $47\,619\,064$. Every larger $s$ requires $j>2\cdot10^9/21$.
+The drop is one, and $n$ is odd. The signed denominator coefficient
+therefore increases by one. The inverse changes by minus one as in
+the proof of Theorem 1.
+\end{proof}
+
+Janji\'c \cite[Example 7, p.~8]{jan} describes partial agreement with A289921.
+The separate guide A078140 \cite{guide} uses $\lfloor(k+1)r\rfloor$
+for $3/2\le r<5/3$. Its positivity, strict increase and ratio limits
+lie outside Theorem 1.
+
+\section{Scope of the proofs}
+The declaration \texttt{result} in
+\href{https://github.com/the-omega-institute/trureturing/blob/79dfe4f731baccd42dd3c56cf6331a0ddd3cafdb/D5/S1/Recurrence/Invariants/A289923LeftLimitNonnegative.lean}{\texttt{A289923LeftLimitNonnegative.lean}}
+proves existence and uniqueness of the integer sequence satisfying
+\texttt{IsLeftLimit} at $19/21$ and nonnegativity for every index including
+zero. Its \texttt{floor\_stable} and \texttt{inverse\_stable} give the
+one-sided bound in the proof of Theorem 1 at this parameter.
+
+In the two formalizations of Genbox \cite{gen}, the
+\href{https://github.com/lefttosolve2/open-math-agents/blob/fa4e072689610dc5d8ccf1e2032a18e07f9401f0/statements/oeis-a289923.lean}{A289923 weights}
+are $\lceil19(k+1)/21\rceil$ and the
+\href{https://github.com/lefttosolve2/open-math-agents/blob/0361aedf1f8f84464e0c0d96706b7274ecb1c146/statements/oeis-a289921.lean}{A289921 weights}
+are $1+\lfloor9(k+1)/10\rfloor$.
+In each proof file
+(\href{https://github.com/lefttosolve2/open-math-agents/blob/fa4e072689610dc5d8ccf1e2032a18e07f9401f0/proofs/oeis-a289923.lean}{A289923},
+\href{https://github.com/lefttosolve2/open-math-agents/blob/0361aedf1f8f84464e0c0d96706b7274ecb1c146/proofs/oeis-a289921.lean}{A289921}),
+\texttt{DP} proves the denominator identity and \texttt{a\_nonneg}
+proves nonnegativity for these fixed weights.
+
+The family identities, comparison, support, endpoint and sharp cutoff
+have written proofs above. The accompanying \texttt{verify.py} checks
+the formulas by exact arithmetic through degree $400$ for even
+$m=2,\ldots,20$ and $2\le d\le10$, and compares the three step-ten
+recurrences with Ray Chandler's tables through degree $10\,000$.
+
+\begin{thebibliography}{9}
+\bibitem{left} C. Kimberling, \href{https://oeis.org/A289923}{OEIS A289923},
+\href{https://oeis.org/history?seq=A289923&start=10}{revision 2}, 18 July 2017,
+COMMENTS. Revision 14, 22 July 2017, FORMULA and LINKS.
+\bibitem{tenth} C. Kimberling, \href{https://oeis.org/A289921}{OEIS A289921},
+revision 21, 5 July 2019, COMMENTS, FORMULA and LINKS.
+\bibitem{exact} C. Kimberling, \href{https://oeis.org/A289922}{OEIS A289922},
+revision 15, 21 July 2017, DATA, FORMULA and LINKS.
+The rational formulas in [1]--[3] are due to C. Barker, 20 July 2017.
+\bibitem{gen} Genbox, Left to Solve, 28 November 2026, Result and Lean sections for
+\href{https://lefttosolve.com/p/oeis-a289923}{A289923} and
+\href{https://lefttosolve.com/p/oeis-a289921}{A289921}.
+Statements by KoaOkano.
+\bibitem{jan} M. Janji\'c, \emph{On Restricted Ternary Words and Insets},
+\href{https://arxiv.org/abs/1905.04465v1}{arXiv:1905.04465v1}, 2019.
+\bibitem{guide} C. Kimberling, \href{https://oeis.org/A078140}{OEIS A078140},
+revision 17, 10 July 2017, COMMENTS.
+\end{thebibliography}
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}
