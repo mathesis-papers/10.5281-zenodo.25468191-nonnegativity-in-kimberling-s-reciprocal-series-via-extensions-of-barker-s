@@ -5,13 +5,15 @@
 We prove Kimberling's conjecture that all coefficients in the left limit at 19/21 are nonnegative (OEIS A289923, COMMENTS, revision 2, 18 July 2017) by extending Barker's rational formula (20 July 2017) and the positivity argument of Genbox (28 November 2026, A289923, a_nonneg). A family of such limits increases coefficientwise to an exact reciprocal series. For step ten it connects the conjecture to the companion at 9/10. For each even step all members have the same positive indices, with last zero at 69 for step ten.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25468192](https://doi.org/10.5281/zenodo.25468192)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25468191](https://doi.org/10.5281/zenodo.25468191)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [oeis-a289923-left-limit-nonnegativity](https://mathesis-omega-research.apps.chrono-ai.fun/papers/oeis-a289923-left-limit-nonnegativity?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Nonnegativity in Kimberling's reciprocal series via extensions of Barker's formulas and Genbox's proofs. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/oeis-a289923-left-limit-nonnegativity?version=1
+Haobo Ma, Wenlin Zhang (2026). Nonnegativity in Kimberling's reciprocal series via extensions of Barker's formulas and Genbox's proofs. Mathesis, version 1. https://doi.org/10.5281/zenodo.25468192
 
 ## Statement progress
 
